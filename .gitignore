@@ -1,0 +1,48 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+maven-status/
+!.mvn/wrapper/maven-wrapper.jar
+
+#VsCode
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.vscode/
+
+# Environment
+.env
+
+# Others
+node_modules/
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Test
+/test-output/
+
+# Misc
+*.swp
+*.swo
+
+# Exclude local configuration
+application-dev.yml

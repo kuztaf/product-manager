@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+app:
+  mongodb:
+    enabled: true
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/webflux_products
+      auto-index-creation: true
+  application:
+    name: webflux-api
+
+logging:
+  level:
+    org.springframework.data.mongodb: DEBUG
+    reactor.netty: DEBUG
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+    prometheus:
+      enabled: true
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+  observations:
+    key-values:
+      application: webflux-api
